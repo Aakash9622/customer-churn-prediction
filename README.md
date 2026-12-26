@@ -7,7 +7,6 @@ A retention team needs to know which customers are at risk before they leave. Th
 
 ## Data
 Telecom customer churn dataset from Kaggle: 7,043 rows, 21 columns. Target: `Churn`.
-Source: [ADD KAGGLE LINK]
 
 ## Approach
 1. Converted `TotalCharges` to numeric and dropped 11 rows with missing values (7,032 rows left).
@@ -35,4 +34,3 @@ For comparison, predicting "no churn" for everyone would score about 73.4% accur
 pip install -r requirements.txt
 jupyter notebook
 ```
-Download the dataset from the link above and place it where the notebook expects it.
